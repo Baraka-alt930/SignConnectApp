@@ -1,0 +1,59 @@
+
+name: signconnect
+description: "AI-powered Tanzanian Sign Language translation application."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Camera integration
+  camera: 0.12.2
+
+  # Microphone and speech input (to be integrated)
+  speech_to_text: ^7.3.0
+
+  # Text-to-speech output
+  flutter_tts: ^4.2.5
+
+  # Local storage
+  shared_preferences: ^2.5.3
+
+  # Local database
+  sqflite: ^2.4.2
+
+  # Internet communication with AI backend
+  http: ^1.5.0
+  url_launcher: ^6.3.2
+  model_viewer_plus: ^1.10.0
+
+  # File and application paths
+  path_provider: ^2.1.5
+
+  # Permissions
+  permission_handler: ^12.0.1
+    
+  hand_landmarker: ^3.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
+    - assets/models/
+    - assets/sounds/
